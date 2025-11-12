@@ -23,6 +23,7 @@ class PracticalTest01Var08MainActivity : AppCompatActivity() {
     private lateinit var startForResult: ActivityResultLauncher<Intent>
     private var playerAnswerText = ""
 
+
     inner class ButtonListener: View.OnClickListener{
         override fun onClick(v: View?) {
             var riddleValue = riddleText.text.toString()
@@ -89,7 +90,6 @@ class PracticalTest01Var08MainActivity : AppCompatActivity() {
                 Log.w("RESTORE", "Fail")
             }
         }
-
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
